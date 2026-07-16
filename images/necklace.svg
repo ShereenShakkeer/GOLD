@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="chain-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7d97a"/>
+      <stop offset="100%" stop-color="#b98d1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="#0f0d0c" rx="40"/>
+  <path d="M120 210 C180 90 420 90 480 210" fill="none" stroke="url(#chain-grad)" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="300" cy="210" r="60" fill="#f9e4a3"/>
+  <circle cx="300" cy="210" r="24" fill="#fff" opacity="0.85"/>
+  <path d="M300 270 v90" stroke="#f7d97a" stroke-width="18" stroke-linecap="round"/>
+  <path d="M180 150 l-20 -30" stroke="#f7d97a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M420 150 l20 -30" stroke="#f7d97a" stroke-width="14" stroke-linecap="round"/>
+</svg>

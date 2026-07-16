@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <radialGradient id="ring-grad" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#fff5cd"/>
+      <stop offset="100%" stop-color="#d9ab2d"/>
+    </radialGradient>
+  </defs>
+  <rect width="500" height="500" fill="#121212" rx="40"/>
+  <circle cx="250" cy="250" r="120" fill="url(#ring-grad)" stroke="#e9cb5e" stroke-width="28"/>
+  <circle cx="250" cy="250" r="70" fill="#121212"/>
+  <path d="M250 130 l20 -40 l45 10 l15 50" stroke="#f7e7b8" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <line x1="180" y1="160" x2="210" y2="140" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <line x1="315" y1="140" x2="330" y2="120" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+</svg>
