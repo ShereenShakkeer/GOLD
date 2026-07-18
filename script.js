@@ -1,11 +1,33 @@
-// Product card subtle hover (kept for fine-grained control)
+// Enhanced product card interaction with sophisticated hover effects
 const cards = document.querySelectorAll('.product-card');
 
 cards.forEach(card => {
+  // Mouse enter event with smooth transform
   card.addEventListener('mouseenter', () => {
-    card.style.transform = 'translateY(-10px) scale(1.01)';
+    card.style.transition = 'transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease';
+    card.style.transform = 'translateY(-12px) scale(1.02)';
   });
+  
+  // Mouse leave event
   card.addEventListener('mouseleave', () => {
+    card.style.transform = '';
+  });
+  
+  // Mouse move for subtle parallax depth
+  card.addEventListener('mousemove', (e) => {
+    const rect = card.getBoundingClientRect();
+    const x = (e.clientX - rect.left) / rect.width;
+    const y = (e.clientY - rect.top) / rect.height;
+    const rotateX = (y - 0.5) * 2;
+    const rotateY = (x - 0.5) * -2;
+    
+    card.style.transition = 'none';
+    card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-12px) scale(1.02)`;
+  });
+  
+  // Reset perspective on mouse leave
+  card.addEventListener('mouseleave', () => {
+    card.style.transition = 'transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1)';
     card.style.transform = '';
   });
 });
