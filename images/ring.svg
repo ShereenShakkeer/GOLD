@@ -2,12 +2,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380" preserveAspectRatio="xMidYMid meet">
   <defs>
     <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#ffd95f;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#fff3b2;stop-opacity:1" />
       <stop offset="50%" style="stop-color:#d4af37;stop-opacity:1" />
       <stop offset="100%" style="stop-color:#8f6b16;stop-opacity:1" />
     </linearGradient>
     <radialGradient id="gemShine" cx="30%" cy="20%" r="70%">
-      <stop offset="0%" style="stop-color:#fff7ba;stop-opacity:0.95" />
+      <stop offset="0%" style="stop-color:#fff8c7;stop-opacity:0.95" />
       <stop offset="45%" style="stop-color:#ffd95f;stop-opacity:0.82" />
       <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0" />
     </radialGradient>
@@ -17,21 +17,21 @@
 
   <g transform="translate(150 196)">
     <ellipse cx="0" cy="48" rx="58" ry="18" fill="#6b5b25" opacity="0.24" />
-    <path d="M -58 -18 C -58 -34 -44 -50 -28 -50 L 28 -50 C 44 -50 58 -34 58 -18 L 58 18 C 58 34 44 50 28 50 L -28 50 C -44 50 -58 34 -58 18 Z" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="2.2" />
-    <path d="M -40 -18 C -40 -30 -32 -38 -20 -38 L 20 -38 C 32 -38 40 -30 40 -18 L 40 18 C 40 30 32 38 20 38 L -20 38 C -32 38 -40 30 -40 18 Z" fill="#fff4bf" opacity="0.24" />
+    <path d="M -60 -20 C -60 -34 -48 -50 -32 -50 L 32 -50 C 48 -50 60 -34 60 -20 L 60 20 C 60 34 48 50 32 50 L -32 50 C -48 50 -60 34 -60 20 Z" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="2.2" />
+    <path d="M -42 -16 C -42 -28 -34 -38 -22 -38 L 22 -38 C 34 -38 42 -28 42 -16 L 42 16 C 42 28 34 38 22 38 L -22 38 C -34 38 -42 28 -42 16 Z" fill="#fff4bf" opacity="0.24" />
     <circle cx="0" cy="0" r="24" fill="url(#gemShine)" />
-    <polygon points="0,-18 14,-8 14,8 0,18 -14,8 -14,-8" fill="#ffd95f" opacity="0.76" />
+    <polygon points="0,-18 14,-8 14,8 0,18 -14,8 -14,-8" fill="#ffd95f" opacity="0.78" />
     <circle cx="-8" cy="-8" r="5.6" fill="#fff7ba" opacity="0.9" />
     <circle cx="8" cy="8" r="3" fill="#fff7ba" opacity="0.72" />
-    <g stroke="#8f6b16" stroke-width="0.8" opacity="0.5">
+    <g stroke="#8f6b16" stroke-width="0.9" opacity="0.52">
       <line x1="-14" y1="-8" x2="-14" y2="8" />
       <line x1="0" y1="-18" x2="0" y2="18" />
       <line x1="14" y1="-8" x2="14" y2="8" />
     </g>
   </g>
 
-  <path d="M 112 92 C 104 68 90 56 80 54" stroke="#ffd95f" stroke-width="2.2" stroke-linecap="round" opacity="0.75" />
-  <path d="M 188 92 C 196 68 210 56 220 54" stroke="#ffd95f" stroke-width="2.2" stroke-linecap="round" opacity="0.75" />
-  <circle cx="78" cy="50" r="8" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1" />
-  <circle cx="222" cy="50" r="8" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1" />
+  <path d="M 112 92 C 104 68 90 56 80 54" stroke="#ffe08c" stroke-width="2.3" stroke-linecap="round" opacity="0.8" />
+  <path d="M 188 92 C 196 68 210 56 220 54" stroke="#ffe08c" stroke-width="2.3" stroke-linecap="round" opacity="0.8" />
+  <circle cx="78" cy="50" r="8.4" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1" />
+  <circle cx="222" cy="50" r="8.4" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1" />
 </svg>

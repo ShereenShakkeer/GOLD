@@ -2,18 +2,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet">
   <defs>
     <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#ffe68f;stop-opacity:1" />
-      <stop offset="35%" style="stop-color:#d4af37;stop-opacity:1" />
-      <stop offset="70%" style="stop-color:#b8860b;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#7b5108;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#fff4bc;stop-opacity:1" />
+      <stop offset="35%" style="stop-color:#f2cb5b;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#d4af37;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8a5b0d;stop-opacity:1" />
     </linearGradient>
     <linearGradient id="bgGlow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#332611;stop-opacity:0.95" />
-      <stop offset="100%" style="stop-color:#0c0805;stop-opacity:0.95" />
+      <stop offset="0%" style="stop-color:#442f13;stop-opacity:0.96" />
+      <stop offset="100%" style="stop-color:#120c05;stop-opacity:0.96" />
     </linearGradient>
     <radialGradient id="goldShine" cx="30%" cy="20%" r="70%">
-      <stop offset="0%" style="stop-color:#fff3b8;stop-opacity:0.95" />
-      <stop offset="55%" style="stop-color:#ffd95f;stop-opacity:0.45" />
+      <stop offset="0%" style="stop-color:#fff8d0;stop-opacity:0.85" />
+      <stop offset="55%" style="stop-color:#ffd766;stop-opacity:0.38" />
       <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0" />
     </radialGradient>
     <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
@@ -26,26 +26,24 @@
   </defs>
 
   <rect x="20" y="20" width="360" height="460" rx="34" fill="url(#bgGlow)" />
-  <rect x="36" y="36" width="328" height="428" rx="28" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
-  <circle cx="200" cy="130" r="128" fill="url(#goldShine)" opacity="0.82" />
-  <circle cx="302" cy="108" r="24" fill="#ffe08c" opacity="0.28" />
-  <circle cx="106" cy="370" r="18" fill="#d4af37" opacity="0.18" />
-  <circle cx="320" cy="382" r="10" fill="#ffe08c" opacity="0.2" />
+  <rect x="36" y="36" width="328" height="428" rx="28" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1.2" />
+  <circle cx="212" cy="120" r="132" fill="url(#goldShine)" opacity="0.82" />
+  <circle cx="302" cy="108" r="26" fill="#ffe08c" opacity="0.24" />
+  <circle cx="104" cy="372" r="20" fill="#d4af37" opacity="0.16" />
+  <circle cx="320" cy="384" r="12" fill="#ffe08c" opacity="0.18" />
 
-  <g transform="translate(200 250)">
-    <ellipse cx="0" cy="96" rx="74" ry="18" fill="#6f5521" opacity="0.25" />
-
+  <g transform="translate(200 248)">
+    <ellipse cx="0" cy="102" rx="80" ry="20" fill="#6f5521" opacity="0.25" />
     <g filter="url(#softGlow)">
-      <circle cx="0" cy="-6" r="64" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="2.8" />
-      <circle cx="0" cy="-6" r="48" fill="none" stroke="#fff4c2" stroke-width="1.8" opacity="0.85" />
-      <circle cx="0" cy="-6" r="34" fill="none" stroke="#8f6b16" stroke-width="2.2" opacity="0.55" />
-      <circle cx="-10" cy="-16" r="20" fill="#fff6c9" opacity="0.42" />
-      <path d="M -12 -84 C -24 -110 -12 -122 0 -126 C 12 -122 24 -110 12 -84" fill="none" stroke="#fff0aa" stroke-width="3" stroke-linecap="round" opacity="0.8" />
+      <circle cx="0" cy="-6" r="66" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="3" />
+      <circle cx="0" cy="-6" r="48" fill="none" stroke="#fff4c2" stroke-width="1.8" opacity="0.9" />
+      <circle cx="0" cy="-6" r="34" fill="none" stroke="#8f6b16" stroke-width="2.3" opacity="0.55" />
+      <circle cx="-8" cy="-14" r="22" fill="#fff8d8" opacity="0.42" />
     </g>
 
     <g id="petal" filter="url(#softGlow)">
-      <ellipse cx="0" cy="-82" rx="17" ry="28" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1.2" />
-      <ellipse cx="0" cy="-72" rx="7" ry="12" fill="#fff4bf" opacity="0.36" />
+      <ellipse cx="0" cy="-90" rx="20" ry="30" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1.3" />
+      <ellipse cx="0" cy="-78" rx="8" ry="12" fill="#fff6c9" opacity="0.38" />
     </g>
     <use href="#petal" transform="rotate(45)" />
     <use href="#petal" transform="rotate(90)" />
@@ -55,19 +53,19 @@
     <use href="#petal" transform="rotate(270)" />
     <use href="#petal" transform="rotate(315)" />
 
-    <path d="M -10 56 C -10 84 -12 112 -12 132" stroke="#d4af37" stroke-width="3.4" stroke-linecap="round" />
-    <path d="M 10 56 C 10 84 12 112 12 132" stroke="#d4af37" stroke-width="3.4" stroke-linecap="round" />
-    <path d="M -12 132 C -6 148 6 148 12 132" stroke="#8f6b16" stroke-width="1.6" stroke-linecap="round" opacity="0.75" />
-    <circle cx="-12" cy="142" r="7.6" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1" />
-    <circle cx="12" cy="142" r="7.6" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1" />
-    <path d="M -48 42 C -56 24 -64 18 -78 10" stroke="#ffd95f" stroke-width="2.5" stroke-linecap="round" opacity="0.75" />
-    <path d="M 48 42 C 56 24 64 18 78 10" stroke="#ffd95f" stroke-width="2.5" stroke-linecap="round" opacity="0.75" />
+    <path d="M -10 58 C -10 90 -12 120 -12 142" stroke="#d4af37" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 10 58 C 10 90 12 120 12 142" stroke="#d4af37" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M -12 142 C -6 158 6 158 12 142" stroke="#8f6b16" stroke-width="1.6" stroke-linecap="round" opacity="0.8" />
+    <circle cx="-12" cy="150" r="8.2" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1" />
+    <circle cx="12" cy="150" r="8.2" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1" />
+    <path d="M -50 44 C -60 24 -70 18 -84 10" stroke="#ffe08c" stroke-width="2.5" stroke-linecap="round" opacity="0.85" />
+    <path d="M 50 44 C 60 24 70 18 84 10" stroke="#ffe08c" stroke-width="2.5" stroke-linecap="round" opacity="0.85" />
   </g>
 
-  <circle cx="92" cy="92" r="12" fill="url(#goldGradient)" opacity="0.85" stroke="#8f6b16" stroke-width="1" />
-  <circle cx="314" cy="122" r="10" fill="url(#goldGradient)" opacity="0.7" stroke="#8f6b16" stroke-width="1" />
-  <circle cx="84" cy="352" r="8" fill="url(#goldGradient)" opacity="0.6" stroke="#8f6b16" stroke-width="1" />
+  <circle cx="92" cy="92" r="12" fill="url(#goldGradient)" opacity="0.88" stroke="#8f6b16" stroke-width="1" />
+  <circle cx="314" cy="122" r="10" fill="url(#goldGradient)" opacity="0.74" stroke="#8f6b16" stroke-width="1" />
+  <circle cx="84" cy="352" r="8" fill="url(#goldGradient)" opacity="0.62" stroke="#8f6b16" stroke-width="1" />
   <circle cx="320" cy="382" r="9" fill="url(#goldGradient)" opacity="0.72" stroke="#8f6b16" stroke-width="1" />
-  <circle cx="262" cy="338" r="5" fill="#fff6c9" opacity="0.75" />
-  <circle cx="145" cy="164" r="4.2" fill="#fff6c9" opacity="0.7" />
+  <circle cx="260" cy="338" r="5" fill="#fff6c9" opacity="0.8" />
+  <circle cx="146" cy="164" r="4.2" fill="#fff6c9" opacity="0.78" />
 </svg>

@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid meet">
   <defs>
     <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#ffd95f;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#fff3b2;stop-opacity:1" />
       <stop offset="50%" style="stop-color:#d4af37;stop-opacity:1" />
       <stop offset="100%" style="stop-color:#8f6b16;stop-opacity:1" />
     </linearGradient>
@@ -15,22 +15,23 @@
   <rect x="24" y="24" width="252" height="352" rx="28" fill="#140f0b" opacity="0.08" />
 
   <g transform="translate(80 120)">
-    <path d="M -18 0 Q 0 -32 18 0" fill="url(#gemShine)" stroke="#8f6b16" stroke-width="2" />
-    <circle cx="0" cy="0" r="10" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1.4" />
-    <circle cx="-3" cy="-3" r="4.8" fill="#fff4bf" opacity="0.55" />
-    <rect x="-2" y="-36" width="4" height="28" fill="url(#goldGradient)" rx="2" stroke="#8f6b16" stroke-width="1" />
-    <path d="M 0 -36 L 0 -72" stroke="url(#goldGradient)" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M -18 0 Q 0 -34 18 0" fill="url(#gemShine)" stroke="#8f6b16" stroke-width="2" />
+    <circle cx="0" cy="0" r="10.8" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1.4" />
+    <circle cx="-3" cy="-3" r="5.2" fill="#fff4bf" opacity="0.56" />
+    <rect x="-2.2" y="-36" width="4.4" height="28" fill="url(#goldGradient)" rx="2.2" stroke="#8f6b16" stroke-width="1" />
+    <path d="M 0 -36 L 0 -72" stroke="url(#goldGradient)" stroke-width="2.7" stroke-linecap="round" />
   </g>
 
   <g transform="translate(220 120)">
-    <path d="M -18 0 Q 0 -32 18 0" fill="url(#gemShine)" stroke="#8f6b16" stroke-width="2" />
-    <circle cx="0" cy="0" r="10" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1.4" />
-    <circle cx="-3" cy="-3" r="4.8" fill="#fff4bf" opacity="0.55" />
-    <rect x="-2" y="-36" width="4" height="28" fill="url(#goldGradient)" rx="2" stroke="#8f6b16" stroke-width="1" />
-    <path d="M 0 -36 L 0 -72" stroke="url(#goldGradient)" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M -18 0 Q 0 -34 18 0" fill="url(#gemShine)" stroke="#8f6b16" stroke-width="2" />
+    <circle cx="0" cy="0" r="10.8" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1.4" />
+    <circle cx="-3" cy="-3" r="5.2" fill="#fff4bf" opacity="0.56" />
+    <rect x="-2.2" y="-36" width="4.4" height="28" fill="url(#goldGradient)" rx="2.2" stroke="#8f6b16" stroke-width="1" />
+    <path d="M 0 -36 L 0 -72" stroke="url(#goldGradient)" stroke-width="2.7" stroke-linecap="round" />
   </g>
 
-  <circle cx="150" cy="274" r="10" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1.4" />
-  <circle cx="118" cy="250" r="7" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1.2" />
-  <circle cx="182" cy="250" r="7" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1.2" />
+  <circle cx="150" cy="274" r="10.6" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1.4" />
+  <circle cx="118" cy="248" r="7.2" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1.2" />
+  <circle cx="182" cy="248" r="7.2" fill="url(#goldGradient)" stroke="#8f6b16" stroke-width="1.2" />
+  <circle cx="150" cy="226" r="4.4" fill="#fff8ca" opacity="0.84" />
 </svg>
